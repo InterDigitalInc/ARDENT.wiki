@@ -15,7 +15,7 @@ Following steps include cloning ARDENT application code and then compiling it.
 1. Clone ARDENT repository using following command.
 
 ```bash
-~$ git clone https://kopsvas19p.interdigital.com/robitzsx/ardent /usr/local/src/ardent
+~$ git clone https://github.com/InterDigitalInc/ARDENT.git /usr/local/src/ardent
 ```
 
 2. Move to ardent command folder (`ardent/cmd/ardent`) and build the code.
